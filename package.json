@@ -1,6 +1,6 @@
 {
   "name": "dsh-stella-persona",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "星塔旅人人格库：110 张角色人格卡，供 DSH 读取、检索与切换人格。",
   "type": "module",
   "main": "./lib/index.js",
