@@ -1,1 +1,3 @@
-LSBpbnNlcnQ6CiAgICAtIGlkOiBzdGVsbGEtcGVyc29uYQogICAgICBuYW1lOiBkc2gtc3RlbGxhLXBlcnNvbmEK
+- insert:
+    - id: stella-persona
+      name: dsh-stella-persona

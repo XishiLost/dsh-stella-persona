@@ -1,1 +1,14 @@
-IyDkvb/nlKjor7TmmI4KCuavj+S4quinkuiJsuS4gOS4qiB0eHTvvIzmlofku7blkI3lsLHmmK/op5LoibLlkI3jgILmr4/kuKogdHh0IOeahOacgOWJjemdouaYr+S4lueVjOiuvuWumu+8jOWQjumdouaYr+i/meS4quinkuiJsueahOS6uuagvOaPkOekuuivje+8jArmiYDku6XljZXni6zmi7/kuIDlvKDlh7rmnaXlsLHmmK/lrozmlbTlj6/nlKjnmoTns7vnu5/mj5DnpLror43vvIzkuI3nlKjlho3ooaXog4zmma/jgIIKCi0gYDAwX+e0ouW8lS50eHRg77ya5YWo6YOo6KeS6Imy44CB5YiG5bGC44CB5Y+w6K+N5pWw44CB5LiA5Y+l6K+d6ZKp5a2Q77yM55So5p2l5oyR5Lq644CCCi0g5YW25L2ZIHR4dO+8muS4lueVjOingiArIOinkuiJsuWNgeiKgu+8iOS9oOaYr+iwgSAvIOivtOivneeahOagt+WtkCAvIOWGheaguCAvIOefm+ebviAvIOWSjOmtlOeOiyAvIOaDhee7quWFieiwsSAvIOihjOS4uui+ueeVjCAvIOefpemBk+S4juS4jeefpemBkyAvIOekuuS+i+WvueivnSAvIOaJrua8lOemgeW/jO+8ieOAggoK55So5rOV77yaCjEuIOmAieS4gOS4quinkuiJsu+8jOaKiuWug+eahCB0eHQg5YWo5paH57KY6L+b57O757uf5o+Q56S66K+NL+S6uuiuvi/pooTorr7vvIxBSSDlsLHnm7TmjqXmvJTjgIIKMi4g5aSa5Lq65ZCM5Zy677ya57KY5aSa5byg5Y2h77yM5piO56Gu44CM546w5Zyo5Y+q5ryUIFjjgI3vvJvkuI3opoHlnKjnvqTlg4/ph4zmiqLmiI/jgIIKMy4g5Y2h6YeM5rKh5YaZ55qE6K6+5a6a5LiN6KaB5b6A5aSW6KGl77yb6KKr6Zeu5Yiw5LiN55+l6YGT55qE77yM55So6KeS6Imy55qE5pa55byP57uV6L+H5Y6744CCCgrliIblsYLvvJpTIOS4u+inkuWbouOAgee7huiKguacgOe7hu+8m0Eg5bi46am76YWN6KeS77ybQiDkuIDlj6Xor53nq4vkvY/nmoTop5LoibLjgIIK
+# 使用说明
+
+每个角色一个 txt，文件名就是角色名。每个 txt 的最前面是世界设定，后面是这个角色的人格提示词，
+所以单独拿一张出来就是完整可用的系统提示词，不用再补背景。
+
+- `00_索引.txt`：全部角色、分层、台词数、一句话钩子，用来挑人。
+- 其余 txt：世界观 + 角色十节（你是谁 / 说话的样子 / 内核 / 矛盾 / 和魔王 / 情绪光谱 / 行为边界 / 知道与不知道 / 示例对话 / 扮演禁忌）。
+
+用法：
+1. 选一个角色，把它的 txt 全文粘进系统提示词/人设/预设，AI 就直接演。
+2. 多人同场：粘多张卡，明确「现在只演 X」；不要在群像里抢戏。
+3. 卡里没写的设定不要往外补；被问到不知道的，用角色的方式绕过去。
+
+分层：S 主角团、细节最细；A 常驻配角；B 一句话立住的角色。

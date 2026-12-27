@@ -1,1 +1,30 @@
-aW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnCmltcG9ydCB7IHRlc3QgfSBmcm9tICdub2RlOnRlc3QnCmltcG9ydCB7IGxpc3RQZXJzb25hcywgcmVhZFBlcnNvbmEgfSBmcm9tICcuLi9saWIvcGVyc29uYXMuanMnCgp0ZXN0KCfntKLlvJXop6PmnpDlh7rlhajpg6jop5LoibLvvIzliIblsYLkuI7lj7Dor43mlbDkuLrmlbDlrZcnLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgYWxsID0gYXdhaXQgbGlzdFBlcnNvbmFzKCkKICBhc3NlcnQub2soYWxsLmxlbmd0aCA+PSAxMTAsIGDmnJ/mnJvoh7PlsJEgMTEwIOS4quinkuiJsu+8jOWunumZhSAke2FsbC5sZW5ndGh9YCkKICBjb25zdCBmaXJzdCA9IGFsbFswXQogIGFzc2VydC5lcXVhbCh0eXBlb2YgZmlyc3QubmFtZSwgJ3N0cmluZycpCiAgYXNzZXJ0Lm9rKFsnUycsICdBJywgJ0InXS5pbmNsdWRlcyhmaXJzdC50aWVyKSkKICBhc3NlcnQuZXF1YWwodHlwZW9mIGZpcnN0LmxpbmVzLCAnbnVtYmVyJykKICBhc3NlcnQub2soYWxsLmV2ZXJ5KChpdGVtKSA9PiBpdGVtLmhvb2subGVuZ3RoID4gMCkpCn0pCgp0ZXN0KCfmjIkgdGllciDkuI4gcXVlcnkg6L+H5rukJywgYXN5bmMgKCkgPT4gewogIGNvbnN0IHNUaWVyID0gYXdhaXQgbGlzdFBlcnNvbmFzKHsgdGllcjogJ1MnIH0pCiAgYXNzZXJ0Lm9rKHNUaWVyLmxlbmd0aCA+IDApCiAgYXNzZXJ0Lm9rKHNUaWVyLmV2ZXJ5KChpdGVtKSA9PiBpdGVtLnRpZXIgPT09ICdTJykpCgogIGNvbnN0IGJ5TmFtZSA9IGF3YWl0IGxpc3RQZXJzb25hcyh7IHF1ZXJ5OiAn5LiA5Y+2JyB9KQogIGFzc2VydC5vayhieU5hbWUuc29tZSgoaXRlbSkgPT4gaXRlbS5uYW1lID09PSAn5LiA5Y+2JykpCn0pCgp0ZXN0KCfor7vlj5bkurrmoLzljaHlhajmlofvvIzmi5Lnu53mnKrnn6XkuI7ot6/lvoTnqb/otoonLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgdGV4dCA9IGF3YWl0IHJlYWRQZXJzb25hKCfkuIDlj7YnKQogIGFzc2VydC5tYXRjaCh0ZXh0LCAv5L2g5piv6LCBLykKICBhc3NlcnQubWF0Y2godGV4dCwgL+S4lueVjC8pCiAgYXdhaXQgYXNzZXJ0LnJlamVjdHMoKCkgPT4gcmVhZFBlcnNvbmEoJ+S4jeWtmOWcqOeahOS6uicpLCBSYW5nZUVycm9yKQogIGF3YWl0IGFzc2VydC5yZWplY3RzKCgpID0+IHJlYWRQZXJzb25hKCcuLi8wMF/ntKLlvJUnKSwgVHlwZUVycm9yKQp9KQo=
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+import { listPersonas, readPersona } from '../lib/personas.js'
+
+test('索引解析出全部角色，分层与台词数为数字', async () => {
+  const all = await listPersonas()
+  assert.ok(all.length >= 110, `期望至少 110 个角色，实际 ${all.length}`)
+  const first = all[0]
+  assert.equal(typeof first.name, 'string')
+  assert.ok(['S', 'A', 'B'].includes(first.tier))
+  assert.equal(typeof first.lines, 'number')
+  assert.ok(all.every((item) => item.hook.length > 0))
+})
+
+test('按 tier 与 query 过滤', async () => {
+  const sTier = await listPersonas({ tier: 'S' })
+  assert.ok(sTier.length > 0)
+  assert.ok(sTier.every((item) => item.tier === 'S'))
+
+  const byName = await listPersonas({ query: '一叶' })
+  assert.ok(byName.some((item) => item.name === '一叶'))
+})
+
+test('读取人格卡全文，拒绝未知与路径穿越', async () => {
+  const text = await readPersona('一叶')
+  assert.match(text, /你是谁/)
+  assert.match(text, /世界/)
+  await assert.rejects(() => readPersona('不存在的人'), RangeError)
+  await assert.rejects(() => readPersona('../00_索引'), TypeError)
+})

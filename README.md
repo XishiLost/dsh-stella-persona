@@ -1,1 +1,82 @@
-IyDmmJ/loZTml4Xkurogwrcg5Lq65qC85bqT77yIZHNoLXN0ZWxsYS1wZXJzb25h77yJCgrmiorjgIrmmJ/loZTml4XkurrjgIsxMTAg5Liq6KeS6Imy5pW055CG5oiQ5Y+v55u05o6l5Y+W55So55qE5Lq65qC85o+Q56S66K+N5Y2h77yM5L6bIERTSCAvIGRzaC1nbyDosIPnlKjjgILmr4/kuKrop5LoibLnmoQgdHh0IOiHquW4puS4lueVjOiuvuWumu+8jOWNleeLrOS4gOW8oOWwseaYr+WujOaVtOWPr+eUqOeahOezu+e7n+aPkOekuuivje+8jOS4jeeUqOWGjeihpeiDjOaZr+OAggoKKirpnZ7lrpjmlrnlkIzkurrkvZzlk4HjgILop5LoibLkuI7liafmg4XniYjmnYPlvZLlrpjmlrnmiYDmnInvvJvmnKzpobnnm67lj6rlgZrkurrnianor63mhJ/nmoTmlbTnkIbkuI7ntKLlvJXjgIIqKgoKIyMg5a6D6IO95YGa5LuA5LmICgrmj5Lku7blkJEgRFNIIOazqOWGjOS4ieS4quW3peWFt++8mgoKfCDlt6XlhbcgfCDkvZznlKggfAp8IC0tLSB8IC0tLSB8CnwgYHN0ZWxsYV9wZXJzb25hX2xpc3RgIHwg5YiX5Ye66KeS6Imy77yM5Y+v5oyJ5YiG5bGC77yIUy9BL0LvvInmiJblhbPplK7or43nrZvpgIkgfAp8IGBzdGVsbGFfcGVyc29uYV9nZXRgIHwg5oyJ6KeS6Imy5ZCN5Y+W5Ye65a6M5pW05Lq65qC85Y2h77yI5LiW55WM6K6+5a6aICsg6KeS6Imy5Y2B6IqC77yJIHwKfCBgc3RlbGxhX3BlcnNvbmFfc3RhdGVgIHwg6K+75Y+WIC8g6K6+572u5b2T5YmN6YCJ5a6a5Lq65qC877yM5L+d5a2Y5Zyo5pys5py6IGB+Ly5kc2gvc3RlbGxhLXBlcnNvbmEvc3RhdGUuanNvbmAgfAoK5pWw5o2u5YWo6YOo5p2l6Ieq5YyF5YaFIGBwZXJzb25hcy8qLnR4dGDvvJtgc3RlbGxhX3BlcnNvbmFfZ2V0YCDlj6ror7vmlofku7bvvIzkuI3ogZTnvZHjgILllK/kuIDlhpnlhaXmmK8gYHN0ZWxsYV9wZXJzb25hX3N0YXRlYCDlnKjmnKzmnLrlhpnkuIDkuKrlsI/nirbmgIHmlofku7bvvIzlm6DmraTluILlnLrpo47pmanmiavmj4/lj6/og73moIforrAgYGZpbGVzeXN0ZW1g77yI5Lit6aOO6Zmp77yJ77yM5bGe5q2j5bi46IO95Yqb54m55b6B77yM6Z2e5oG25oSP5Yik5pat44CCCgojIyDkurrmoLzljaHnu5PmnoQKCuavj+W8oOWNoeaMieWbuuWumuWNgeiKgue7hOe7h++8muS9oOaYr+iwgSAvIOivtOivneeahOagt+WtkCAvIOWGheaguCAvIOefm+ebviAvIOWSjOmtlOeOiyAvIOaDhee7quWFieiwsSAvIOihjOS4uui+ueeVjCAvIOefpemBk+S4juS4jeefpemBkyAvIOekuuS+i+WvueivnSAvIOaJrua8lOemgeW/jOOAggoKLSBgcGVyc29uYXMvMDBf57Si5byVLnR4dGDvvJrlhajpg6jop5LoibLjgIHliIblsYLjgIHlj7Dor43mlbDkuI7kuIDlj6Xor53pkqnlrZDjgIIKLSBgcGVyc29uYXMvMDBf5oC76K6+5a6aLnR4dGDjgIFgcGVyc29uYXMvMDBf5L2/55So6K+05piOLnR4dGDvvJrpgJrnlKjlupXnqL/kuI7nlKjms5XjgIIKCueUqOazle+8muWPluWHuuafkOW8oOWNoeWFqOaWh+aUvui/m+ezu+e7n+aPkOekuuivjSAvIOS6uuiuviAvIOmihOiuvu+8m+WkmuS6uuWQjOWcuuaXtuaYjuehruOAjOeOsOWcqOWPqua8lCBY44CN44CC5Y2h6YeM5rKh5YaZ55qE6K6+5a6a5LiN6KaB5b6A5aSW6KGl44CCCgojIyDlronoo4UKCumAmui/hyBEU0ggR28g5o+S5Lu25biC5Zy65pCc57SiIGBkc2gtc3RlbGxhLXBlcnNvbmFgIOWuieijhe+8jOaIlueUqCBkc2ggQ0xJIOS7juacrOWcsOebruW9leWuieijheOAguWuieijheWQjuiuqeaooeWei+iwg+eUqCBgc3RlbGxhX3BlcnNvbmFfbGlzdGAg6K+V5LiA5Y+l5Y2z5Y+v56Gu6K6k5Yqg6L295oiQ5Yqf44CCCgojIyDlhbzlrrnojIPlm7QKCi0gTm9kZSA+PSAyMi4xOQotIERTSCAvIGRzaC10b29scyBgPj0wLjIuMS1yYy4yIDwwLjMuMC0wYAoKIyMg5byA5Y+R5LiO5qCh6aqMCgpgYGBzaApucG0gaW5zdGFsbCAtLWlnbm9yZS1zY3JpcHRzCm5wbSB0ZXN0CmBgYAoKYEBkZWVwc2Vlay1haS9kc2gtdG9vbHNgIOeUsSBEU0gg6L+Q6KGM5pe25LulIHBlZXIg5o+Q5L6b77yM5LiN6ZqP5YyF5YiG5Y+R44CCCgojIyDorrjlj68KCk1JVOOAguingSBbTElDRU5TRV0oLi9MSUNFTlNFKeOAggo=
+# 星塔旅人 · 人格库（dsh-stella-persona）
+
+把《星塔旅人》110 个角色整理成可直接取用的人格提示词卡，供 DSH / dsh-go 调用。每个角色的 txt 自带世界设定，单独一张就是完整可用的系统提示词，不用再补背景。
+
+**非官方同人作品。角色与剧情版权归官方所有；本项目只做人物语感的整理与索引。**
+
+## 它能做什么
+
+插件向 DSH 注册三个工具：
+
+| 工具 | 作用 |
+| --- | --- |
+| `stella_persona_list` | 列出角色，可按分层（S/A/B）或关键词筛选 |
+| `stella_persona_get` | 按角色名取出完整人格卡（世界设定 + 角色十节） |
+| `stella_persona_state` | 读取 / 设置当前选定人格，保存在本机 `~/.dsh/stella-persona/state.json` |
+
+调用示例（工具参数）：
+
+| 场景 | 调用 |
+| --- | --- |
+| 列出 S 层角色 | `stella_persona_list({ tier: "S" })` |
+| 按名字或一句话钩子搜索 | `stella_persona_list({ query: "琥珀" })` |
+| 取出完整人格卡 | `stella_persona_get({ name: "琥珀" })` |
+| 记住当前人格 | `stella_persona_state({ action: "set", name: "琥珀" })` |
+| 查看当前人格 | `stella_persona_state({ action: "get" })` |
+
+数据全部来自包内 `personas/*.txt`；`stella_persona_get` 只读文件，不联网。唯一写入是 `stella_persona_state` 在本机写一个小状态文件，因此市场风险扫描可能标记 `filesystem`（中风险），属正常能力特征，非恶意判断。状态文件路径可通过环境变量 `DSH_STELLA_PERSONA_STATE` 覆盖。
+
+## 人格卡结构
+
+每张卡固定包含「世界（先读）」+ 十节：你是谁 / 你说话的样子 / 你的内核 / 你的矛盾 / 你和魔王 / 情绪光谱 / 行为边界 / 知道与不知道 / 示例对话 / 扮演禁忌。
+
+- `personas/00_索引.txt`：110 个角色（S 36 / A 37 / B 37）、分层、台词数与一句话钩子，用来挑人。
+- `personas/00_总设定.txt`：群像/通用底稿与扮演规则。
+- `personas/00_使用说明.txt`：单卡与多人同场的用法。
+
+用法：取出某张卡全文放进系统提示词 / 人设 / 预设；多人同场时明确「现在只演 X」。卡里没写的设定不要往外补。
+
+## 目录结构
+
+```
+dsh-stella-persona/
+├── lib/                     # 插件入口与三个工具实现
+│   ├── index.js             # 注册 stella_persona_list/get/state
+│   ├── personas.js          # 索引筛选与人格卡读取
+│   ├── state.js             # 本机状态读写
+│   └── view.js              # 展示视图
+├── personas/                # 110 张角色卡 + 索引/总设定/使用说明
+├── market-entry/            # dsh-go-market 投稿条目
+├── test/                    # 单元测试
+├── cordis.patch.yml         # DSH bundle 补丁声明
+└── package.json
+```
+
+## 安装
+
+通过 DSH Go 插件市场搜索 `dsh-stella-persona` 安装，或用 dsh CLI 从本地目录安装。安装后让模型调用 `stella_persona_list` 试一句即可确认加载成功。
+
+## 兼容范围
+
+- Node >= 22.19
+- DSH / dsh-tools `>=0.2.1-rc.2 <0.3.0-0`
+
+## 开发与校验
+
+```sh
+npm install --ignore-scripts
+npm test
+```
+
+`@deepseek-ai/dsh-tools` 由 DSH 运行时以 peer 提供，不随包分发。
+
+## 更新记录
+
+- **0.1.1**：修复仓库内文本此前被以 base64 编码入库的问题，README、插件代码、市场投稿条目与 113 个人格卡文件全部恢复为 UTF-8 明文；核对 110 张角色卡与索引（S 36 / A 37 / B 37）；完善本 README。
+- **0.1.0**：初始发布，含 110 张人格卡、三个 DSH 工具与单元测试。
+
+详见 [CHANGELOG.md](./CHANGELOG.md)。
+
+## 许可
+
+MIT。见 [LICENSE](./LICENSE)。

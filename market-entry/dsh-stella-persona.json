@@ -1,1 +1,15 @@
-ewogICJuYW1lIjogImRzaC1zdGVsbGEtcGVyc29uYSIsCiAgInZlcnNpb24iOiAiMC4xLjAiLAogICJ0aXRsZSI6IHsKICAgICJ6aCI6ICLmmJ/loZTml4Xkurogwrcg5Lq65qC85bqTIiwKICAgICJlbiI6ICJTdGVsbGEgUGVyc29uYSBMaWJyYXJ5IgogIH0sCiAgInN1bW1hcnkiOiB7CiAgICAiemgiOiAiMTEwIOS4quaYn+WhlOaXheS6uuinkuiJsueahOS6uuagvOaPkOekuuivjeWNoe+8muaMieWIhuWxguajgOe0ouOAgeS4gOmUruWPluWHuuWujOaVtOezu+e7n+aPkOekuuivje+8jOW5tuWPr+iusOW9leW9k+WJjeS6uuagvOOAgumdnuWumOaWueWQjOS6uu+8jOWPquWBmuS6uueJqeivreaEn+aVtOeQhuOAgiIsCiAgICAiZW4iOiAiMTEwIFN0ZWxsYSBwZXJzb25hIGNhcmRzOiBicm93c2UgYnkgdGllciwgZmV0Y2ggYSBmdWxsIHJlYWR5LXRvLXVzZSBzeXN0ZW0gcHJvbXB0LCBhbmQgcmVtZW1iZXIgdGhlIGFjdGl2ZSBwZXJzb25hLiBVbm9mZmljaWFsIGZhbiB3b3JrIGZvciBjaGFyYWN0ZXItdm9pY2UgcmVmZXJlbmNlIG9ubHkuIgogIH0sCiAgImNhdGVnb3J5IjogInRvb2xzIiwKICAic2NyZWVuc2hvdHMiOiBbXSwKICAiaG9tZXBhZ2UiOiAiaHR0cHM6Ly9naXRodWIuY29tL1hpc2hpTG9zdC9kc2gtc3RlbGxhLXBlcnNvbmEiCn0K
+{
+  "name": "dsh-stella-persona",
+  "version": "0.1.1",
+  "title": {
+    "zh": "星塔旅人 · 人格库",
+    "en": "Stella Persona Library"
+  },
+  "summary": {
+    "zh": "110 个星塔旅人角色的人格提示词卡：按分层检索、一键取出完整系统提示词，并可记录当前人格。非官方同人，只做人物语感整理。",
+    "en": "110 Stella persona cards: browse by tier, fetch a full ready-to-use system prompt, and remember the active persona. Unofficial fan work for character-voice reference only."
+  },
+  "category": "tools",
+  "screenshots": [],
+  "homepage": "https://github.com/XishiLost/dsh-stella-persona"
+}

@@ -1,1 +1,52 @@
-ewogICJuYW1lIjogImRzaC1zdGVsbGEtcGVyc29uYSIsCiAgInZlcnNpb24iOiAiMC4xLjAiLAogICJkZXNjcmlwdGlvbiI6ICLmmJ/loZTml4XkurrkurrmoLzlupPvvJoxMTAg5byg6KeS6Imy5Lq65qC85Y2h77yM5L6bIERTSCDor7vlj5bjgIHmo4DntKLkuI7liIfmjaLkurrmoLzjgIIiLAogICJ0eXBlIjogIm1vZHVsZSIsCiAgIm1haW4iOiAiLi9saWIvaW5kZXguanMiLAogICJleHBvcnRzIjogewogICAgIi4iOiAiLi9saWIvaW5kZXguanMiLAogICAgIi4vcGFja2FnZS5qc29uIjogIi4vcGFja2FnZS5qc29uIiwKICAgICIuL2NvcmRpcy5wYXRjaC55bWwiOiAiLi9jb3JkaXMucGF0Y2gueW1sIgogIH0sCiAgImZpbGVzIjogWwogICAgImxpYiIsCiAgICAicGVyc29uYXMiLAogICAgImNvcmRpcy5wYXRjaC55bWwiLAogICAgIlJFQURNRS5tZCIsCiAgICAiTElDRU5TRSIKICBdLAogICJzY3JpcHRzIjogewogICAgInRlc3QiOiAibm9kZSAtLXRlc3QgdGVzdC8qLnRlc3QuanMiCiAgfSwKICAiZW5naW5lcyI6IHsKICAgICJub2RlIjogIj49MjIuMTkiLAogICAgImRzaCI6ICI+PTAuMi4xLXJjLjIgPDAuMy4wLTAiCiAgfSwKICAicGVlckRlcGVuZGVuY2llcyI6IHsKICAgICJAZGVlcHNlZWstYWkvZHNoLXRvb2xzIjogIj49MC4yLjEtcmMuMiA8MC4zLjAtMCIKICB9LAogICJkZXZEZXBlbmRlbmNpZXMiOiB7CiAgICAiQGRlZXBzZWVrLWFpL2RzaC10b29scyI6ICI+PTAuMi4xLXJjLjIgPDAuMy4wLTAiCiAgfSwKICAiZHNoIjogewogICAgImJ1bmRsZSI6IHsKICAgICAgInBhdGNoIjogIi4vY29yZGlzLnBhdGNoLnltbCIKICAgIH0KICB9LAogICJyZXBvc2l0b3J5IjogewogICAgInR5cGUiOiAiZ2l0IiwKICAgICJ1cmwiOiAiZ2l0K2h0dHBzOi8vZ2l0aHViLmNvbS9YaXNoaUxvc3QvZHNoLXN0ZWxsYS1wZXJzb25hLmdpdCIKICB9LAogICJob21lcGFnZSI6ICJodHRwczovL2dpdGh1Yi5jb20vWGlzaGlMb3N0L2RzaC1zdGVsbGEtcGVyc29uYSIsCiAgImtleXdvcmRzIjogWwogICAgImRzaC1wbHVnaW4iLAogICAgImRzaC1idW5kbGUiLAogICAgInBlcnNvbmEiLAogICAgIuaYn+WhlOaXheS6uiIsCiAgICAi6KeS6Imy5omu5ryUIgogIF0sCiAgImF1dGhvciI6ICJYaXNoaUxvc3QiLAogICJsaWNlbnNlIjogIk1JVCIKfQo=
+{
+  "name": "dsh-stella-persona",
+  "version": "0.1.1",
+  "description": "星塔旅人人格库：110 张角色人格卡，供 DSH 读取、检索与切换人格。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib",
+    "personas",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XishiLost/dsh-stella-persona.git"
+  },
+  "homepage": "https://github.com/XishiLost/dsh-stella-persona",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "persona",
+    "星塔旅人",
+    "角色扮演"
+  ],
+  "author": "XishiLost",
+  "license": "MIT"
+}

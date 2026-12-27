@@ -1,1 +1,26 @@
-aW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnCmltcG9ydCB7IHRlc3QgfSBmcm9tICdub2RlOnRlc3QnCmltcG9ydCB7IG1rZHRlbXAsIHJtIH0gZnJvbSAnbm9kZTpmcy9wcm9taXNlcycKaW1wb3J0IG9zIGZyb20gJ25vZGU6b3MnCmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCcKCmNvbnN0IHRlbXAgPSBhd2FpdCBta2R0ZW1wKHBhdGguam9pbihvcy50bXBkaXIoKSwgJ3N0ZWxsYS1wZXJzb25hLXN0YXRlLScpKQpwcm9jZXNzLmVudi5EU0hfU1RFTExBX1BFUlNPTkFfU1RBVEUgPSBwYXRoLmpvaW4odGVtcCwgJ25lc3RlZCcsICdzdGF0ZS5qc29uJykKCmNvbnN0IHsgcmVhZFN0YXRlLCB3cml0ZVN0YXRlLCBzdGF0ZUZpbGVQYXRoIH0gPSBhd2FpdCBpbXBvcnQoJy4uL2xpYi9zdGF0ZS5qcycpCgp0ZXN0KCfliJ3lp4vnirbmgIHkuLrnqbonLCBhc3luYyAoKSA9PiB7CiAgYXNzZXJ0LmRlZXBFcXVhbChhd2FpdCByZWFkU3RhdGUoKSwgeyBhY3RpdmU6IG51bGwgfSkKfSkKCnRlc3QoJ3NldCDlkI7lj6/or7vlm57vvIzlkKvml7bpl7TmiLMnLCBhc3luYyAoKSA9PiB7CiAgY29uc3Qgc2F2ZWQgPSBhd2FpdCB3cml0ZVN0YXRlKCfkuIDlj7YnKQogIGFzc2VydC5lcXVhbChzYXZlZC5hY3RpdmUsICfkuIDlj7YnKQogIGFzc2VydC5vayghTnVtYmVyLmlzTmFOKERhdGUucGFyc2Uoc2F2ZWQudXBkYXRlZEF0KSkpCiAgYXNzZXJ0LmVxdWFsKChhd2FpdCByZWFkU3RhdGUoKSkuYWN0aXZlLCAn5LiA5Y+2JykKICBhc3NlcnQuZXF1YWwoc3RhdGVGaWxlUGF0aCwgcGF0aC5qb2luKHRlbXAsICduZXN0ZWQnLCAnc3RhdGUuanNvbicpKQp9KQoKdGVzdCgn5riF55CG5Li05pe255uu5b2VJywgYXN5bmMgKCkgPT4gewogIGF3YWl0IHJtKHRlbXAsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KQp9KQo=
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+import { mkdtemp, rm } from 'node:fs/promises'
+import os from 'node:os'
+import path from 'node:path'
+
+const temp = await mkdtemp(path.join(os.tmpdir(), 'stella-persona-state-'))
+process.env.DSH_STELLA_PERSONA_STATE = path.join(temp, 'nested', 'state.json')
+
+const { readState, writeState, stateFilePath } = await import('../lib/state.js')
+
+test('初始状态为空', async () => {
+  assert.deepEqual(await readState(), { active: null })
+})
+
+test('set 后可读回，含时间戳', async () => {
+  const saved = await writeState('一叶')
+  assert.equal(saved.active, '一叶')
+  assert.ok(!Number.isNaN(Date.parse(saved.updatedAt)))
+  assert.equal((await readState()).active, '一叶')
+  assert.equal(stateFilePath, path.join(temp, 'nested', 'state.json'))
+})
+
+test('清理临时目录', async () => {
+  await rm(temp, { recursive: true, force: true })
+})
